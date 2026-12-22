@@ -1,0 +1,8 @@
+# XM0005 v001 · back.png
+## 中文实际提交
+严格正后方180度，背向镜头，见后脑、金冠背面与高束长发垂在披风外。双臂稍离体侧。对称羽甲下整片烟黑透明纱覆过后背，透出暗纹丝袍，细金线从肩部顺褶垂下，地面为完整扇形圆弧金边拖尾，轮廓两端绝不可碰画框。后背素净，金乌绣、太阳扣、金穗均在前面不可见，保持侧图发长与羽甲层次。首要要求是拉远相机，按整套衣服连同拖尾的外包轮廓居中，整片烟黑半透明薄纱披风从肩到地面金边全部入画，铺地拖尾最远端和左右边缘外各留至少8%空白灰地，冠顶也留边。单张2:3竖幅摄影。以第一张正面图为准，同一玄曜金乌服装转台换角度。保持哑灰19岁无脸男装人台、黑长发高束余发垂至腰下、镂空日轮金冠与横簪、对称多层黑金錾刻羽甲、黑金护腕、金边玄黑真丝暗纹提花袍、黑金靴与原灰棚柔光。严格保持配饰方位与自然遮挡。无新增纹饰、无字无拼图。
+## English
+Strict 180 degree rear, showing back of crown and high tied hair over cape, arms slightly apart. Sheer smoky black gauze under symmetric pauldrons reveals tonal silk. Fine gold lines follow folds into complete fan-shaped round gold-edged train, neither end touching frame. Plain back, front bird, solar clasp and tassel hidden. Match profile hair length and feather layers. Pull the camera back and center the entire outfit including the train. Show all smoky black sheer gauze from shoulders through gold-edged hem, with at least 8% grey margin beyond the train and on both sides, plus headroom. Single vertical 2:3 photograph. Turntable view of the same Golden Sunbird costume using the first front image as master. Matte grey featureless male mannequin aged 19, high tied black hair falling below waist, openwork golden sun crown and horizontal pin, symmetrical layered engraved black and gold feather pauldrons, black gold bracers, gold-edged black silk tonal jacquard robe, black gold boots, original grey studio soft light. Preserve accessory positions and natural occlusion. No added motifs, lettering or collage.
+
+image_gen · 参考图 front.png、side-left.png、side-right.png · 无独立负向词、无后处理。版本、权重、种子及改写信息未提供。
+Sun Dec 20 16:53:54 UTC 2026

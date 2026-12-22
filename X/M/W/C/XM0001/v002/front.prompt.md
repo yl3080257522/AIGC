@@ -1,0 +1,9 @@
+# XM0001 v002 · front.png
+## 中文实际提交
+沿用参考图的哑光浅灰无脸男装人台与正面棚拍视角，彻底重新设计整套衣服。单幅2:3竖版写实高级影视戏服摄影。19岁中国仙侠剑宗首席巡山弟子，少年锋芒，修长挺拔，肩宽腰窄腿长。主题“霜翎破晓”。强烈的斜向构图贯穿衣服。午夜蓝暗纹丝毛提花占约一半，亮孔雀青重磅真丝占约三成，霜白与冷银形成明亮反差，腰间唯一朱砂红细绳长穗。霜白交领内衫，外罩深蓝右衽修身剑袍，层叠银边孔雀青宽领。穿着者左肩（画面右侧）一片雕花哑银轻肩甲，三片飞羽形银叶叠起，肩下接一幅孔雀青丝缎单肩披帛垂至小腿。右肩简洁。双臂深色窄袖配雕银护腕。墨蓝宽腰封中央银制折峰镂空扣镶青玉。腰下袍摆高开衩，前短后长、不对称斜裁多层长衣片，露出青绿与冰白衬里、黑蓝束腿裤和银边长靴。衣摆一侧大片精细银线刺绣雪峰和云海，渐疏消隐，保留大块深色留白。材质高低光泽分明，织纹针脚真实，轻盈灵动。无武器、无特效、无字、无拼图。浅灰无缝背景，柔和侧光与轮廓光，双臂略张，头顶鞋底均留足边距。
+
+## 英文译文
+Keep the matte light grey faceless male mannequin and frontal studio viewpoint from the reference. Completely redesign the outfit. Single vertical 2:3 photorealistic luxury film costume photograph. A 19-year-old Chinese xianxia sword sect lead mountain patrol disciple, youthful, sharp, tall, broad shoulders, narrow waist and long legs. Theme Frostwing Dawn. Strong diagonals. Half midnight blue tonal silk-wool jacquard, about 30% bright peacock teal heavy silk, contrasting frost white and cool silver, one cinnabar tassel at the waist. White crossed collar under a fitted navy robe wrapping left over right, layered broad teal lapels edged in silver. Three overlapping feather plates in engraved matte silver on wearer’s left shoulder (image right), teal satin drape to calf below it. Clean right shoulder. Dark fitted sleeves and engraved silver bracers. Wide ink blue belt with openwork mountain silver buckle and green jade. High slits, asymmetric bias cut layered high-low panels reveal teal and ice white linings, dark fitted trousers and silver-edged tall boots. Fine silver thread snowy mountain and cloud embroidery fading into negative space on one hem panel. Contrasting sheen, realistic weave and stitching, airy movement. No weapon, effects, text or collage. Seamless grey background, soft side and rim lighting, arms slightly spread, margins above head and below soles.
+
+image_gen · 参考图 ../v001/front.png · 无独立负向词，无后处理。参考权重、模型版本、随机种子及改写信息未提供。
+Sun Dec 20 15:14:50 UTC 2026

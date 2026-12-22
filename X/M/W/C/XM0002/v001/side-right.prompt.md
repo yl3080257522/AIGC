@@ -1,0 +1,8 @@
+# XM0002 v001 · side-right.png
+## 中文实际提交
+严格右侧90度正侧影，与第二张参考朝向相反，头胸脚尖全部朝画面右边，后背披风拖尾朝画面左边，穿着者右耳和右肩正对相机，肩胯重叠。近侧右手略前伸，远臂隐藏。保持第二张袖尖高度、发长及披风长度，横簪按右侧透视缩短。同一件云隐玉清影视戏服转台摄影，只切换视角，保持第一张参考图的造型和冷灰棚景、柔和光比。19岁男性比例浅灰无脸人台，光滑无五官，露额乌黑长直发顶部半束镂空青白玉云冠与单根横玉簪，其余直发在纱披风外沿脊背垂到腰线。保持珍珠白天丝斜纹袍、素白叠交领、宽大广袖、细银线滚边、袖下与袍脚密集向上渐疏的同色如意祥云刺绣。青白玉带板，环扣与双长白穗只在前中。烟白半透明薄纱披风自双肩沿背部自然落地略拖尾，透出下层。单张2:3竖幅全身，玉冠到鞋底和纱尾完整留边。无新增装饰无文字无拼图。
+## English
+Strict right profile opposite reference two. Head, chest and toes point screen right, back and train left. Wearer’s right ear and shoulder nearest, shoulders and hips overlapping. Near hand slightly forward, far arm hidden. Match sleeve tip height, hair and train lengths of second reference, foreshorten pin from right. Turntable photography of the same Cloud Veil and Pure Jade costume. Only change viewpoint. Keep styling, cool grey studio and soft light ratios of first reference. Matte pale grey featureless male mannequin aged 19. Exposed forehead, straight black hair half up in an openwork pale celadon cloud crown with a single transverse jade pin. Remaining hair falls over the cape down the spine to waist level. Pearl white Tencel twill robe, plain layered cross collar, wide sleeves, fine silver piping, tonal ruyi clouds dense at lower sleeves and hem fading upward. Pale jade belt plaques, ring and twin white tassels only at center front. Sheer smoky white gauze cape falls from shoulders down back into a short train, underlying layers visible. Single vertical 2:3 full length photograph, crown through soles and train within frame. No extra ornaments, text or collage.
+
+image_gen · 参考图 front.png、side-left.png · 未用独立负向词或后处理。权重、模型版本、种子和改写信息未提供。
+Sun Dec 20 15:48:58 UTC 2026
